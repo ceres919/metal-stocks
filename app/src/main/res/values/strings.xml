@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">MetalStocks</string>
+    <string name="gold">Золото</string>
+    <string name="silver">Серебро</string>
+    <string name="platinum">Платина</string>
+    <string name="palladium">Палладий</string>
+    <string name="appwidget_text">EXAMPLE</string>
+    <string name="add_widget">Add widget</string>
+    <string name="app_widget_description">This is an app widget description</string>
+</resources>
